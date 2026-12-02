@@ -5,183 +5,98 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Expert Insights Hub | Rare Digital Agency</title>
     <meta name="description" content="Explore technical guides, entity SEO frameworks, speed optimization tactics, and performance marketing strategies from Rare Digital's engineering team.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital,wght@0,400;0,900;1,400&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="../favicon_rare.png">
-    <link rel="stylesheet" href="../global-premium.css">
-    <style>
-      :root {
-        --bg-obsidian: #060608;
-        --purple-accent: #a855f7;
-        --border-glass: rgba(255, 255, 255, 0.08);
-      }
-      body {
-        background-color: var(--bg-obsidian);
-        color: #ffffff;
-        font-family: 'Inter', sans-serif;
-      }
-      .hub-header {
-        padding: 140px 20px 60px;
-        text-align: center;
-        max-width: 900px;
-        margin: 0 auto;
-      }
-      .hub-title {
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 52px;
-        font-weight: 700;
-        margin-bottom: 16px;
-      }
-      .serif-italic {
-        font-family: 'Instrument Serif', Georgia, serif;
-        font-style: italic;
-        font-weight: 400;
-      }
-      .hub-sub {
-        color: rgba(255, 255, 255, 0.7);
-        font-size: 18px;
-        line-height: 1.6;
-      }
-      .articles-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 24px;
-        max-width: 1200px;
-        margin: 40px auto 100px;
-        padding: 0 20px;
-      }
-      @media (max-width: 1024px) {
-        .articles-grid { grid-template-columns: repeat(2, 1fr); }
-      }
-      @media (max-width: 768px) {
-        .articles-grid { grid-template-columns: 1fr; }
-        .hub-title { font-size: 36px; }
-      }
-      .article-card {
-        background: rgba(15, 15, 22, 0.65);
-        backdrop-filter: blur(20px);
-        border: 1px solid var(--border-glass);
-        border-radius: 16px;
-        padding: 32px;
-        text-decoration: none;
-        color: inherit;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        transition: border-color 0.3s, transform 0.3s;
-      }
-      .article-card:hover {
-        border-color: rgba(168, 85, 247, 0.4);
-        transform: translateY(-4px);
-      }
-      .article-tag {
-        font-size: 11px;
-        font-weight: 700;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--purple-accent);
-        margin-bottom: 12px;
-        display: block;
-      }
-      .article-card h3 {
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 20px;
-        font-weight: 700;
-        color: #ffffff;
-        margin-bottom: 12px;
-        line-height: 1.3;
-      }
-      .article-card p {
-        font-size: 14px;
-        color: rgba(255, 255, 255, 0.65);
-        line-height: 1.6;
-        margin-bottom: 24px;
-      }
-      .article-link-text {
-        font-size: 13px;
-        font-weight: 600;
-        color: #c084fc;
-        display: flex;
-        align-items: center;
-        gap: 6px;
-      }
-    </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/pages.css">
 </head>
-<body>
+<body class="page">
 
-    <!-- Header Navigation -->
-    <nav id="nav">
-        <div class="nav-container">
-            <a href="../index.html" class="logo">
-                <img src="../rare_digital.webp" alt="Rare Digital Logo">
-            </a>
-            <div class="nav-links">
-                <a href="../index.html#services">Services</a>
-                <a href="../index.html#how">Process</a>
-                <a href="../index.html#portfolio">Results</a>
-                <a href="../index.html#faq">FAQs</a>
-            </div>
-            <a href="https://calendly.com/lovishv491/30min" target="_blank" rel="noopener noreferrer" class="nav-btn-call">
-                <span>BOOK FREE CALL</span>
-            </a>
-        </div>
+<header class="nav" id="top">
+  <div class="wrap nav__inner">
+    <a class="brand" href="../" aria-label="RareDigital home">Rare<span>Digital</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../#work">Work</a>
+      <a href="../#services">Services</a>
+      <a href="../#results">Results</a>
+      <a href="../insights/index.html">Insights</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <a class="btn btn--small" href="#contact">Book a call</a>
+  </div>
+</header>
 
-    <!-- Hub Header -->
-    <header class="hub-header">
-        <p class="section-tag" style="text-align: center;">KNOWLEDGE BASE</p>
-        <h1 class="hub-title">Rare Digital <span class="serif-italic gradient">Insights Hub</span></h1>
-        <p class="hub-sub">Technical guides, entity search frameworks, speed optimization tactics, and closed-loop attribution models engineered by our team.</p>
-    </header>
-
-    <!-- Articles Grid -->
-    <div class="articles-grid">
-        <a href="seo/entity-based-seo-guide.html" class="article-card">
-            <div>
-                <span class="article-tag">SEO Architecture</span>
-                <h3>Entity-First Knowledge Graphs</h3>
-                <p>How Google evaluates brand relationships and semantic search nodes to dictate ranking success.</p>
-            </div>
-            <span class="article-link-text">Read Guide &rarr;</span>
-        </a>
-
-        <a href="seo/enterprise-crawl-budget-optimization.html" class="article-card">
-            <div>
-                <span class="article-tag">Speed & Auditing</span>
-                <h3>Enterprise Crawl Budget Optimization</h3>
-                <p>Evaluating server crawl budgets, database index errors, and Core Web Vitals to optimize indexing frequencies.</p>
-            </div>
-            <span class="article-link-text">Read Guide &rarr;</span>
-        </a>
-
-        <a href="ludhiana/seo-services-for-ludhiana-businesses.html" class="article-card">
-            <div>
-                <span class="article-tag">Topical Authority</span>
-                <h3>Constructing Content Clusters</h3>
-                <p>How mapping sub-topics and content loops secures long-term topical dominance for high-intent search terms.</p>
-            </div>
-            <span class="article-link-text">Read Guide &rarr;</span>
-        </a>
-
-        <a href="ludhiana/local-seo-for-ludhiana-businesses.html" class="article-card">
-            <div>
-                <span class="article-tag">Local Search</span>
-                <h3>Local SEO & Map Pack Domination</h3>
-                <p>Optimizing Google Business Profiles and local entity citations for high-intent nearby buyers.</p>
-            </div>
-            <span class="article-link-text">Read Guide &rarr;</span>
-        </a>
-
-        <a href="ludhiana/how-to-choose-a-digital-marketing-agency-in-ludhiana.html" class="article-card">
-            <div>
-                <span class="article-tag">Agency Evaluation</span>
-                <h3>Evaluating Digital Agencies</h3>
-                <p>How enterprise brands map acquisition channels and evaluate technical execution over vanity metrics.</p>
-            </div>
-            <span class="article-link-text">Read Guide &rarr;</span>
-        </a>
+<main>
+  <section class="phero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span class="crumbs__sep" aria-hidden="true">/</span><span aria-current="page">Insights</span></nav>
+      <p class="eyebrow">Knowledge base</p>
+      <h1 class="phero__title">Rare Digital Insights Hub</h1>
+      <p class="phero__lead">Technical guides, entity search frameworks, speed optimization tactics, and closed-loop attribution models engineered by our team.</p>
+      
     </div>
+  </section>
 
+  <section class="psec psec--alt">
+    <div class="wrap">
+      
+      <div class="lgrid"><a class="lcard reveal" href="seo/entity-based-seo-guide.html"><span class="lcard__k">SEO Architecture</span><h3 class="lcard__t">Entity-First Knowledge Graphs</h3><span class="lcard__d">How Google evaluates brand relationships and semantic search nodes to dictate ranking success.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="seo/enterprise-crawl-budget-optimization.html"><span class="lcard__k">Speed &amp; Auditing</span><h3 class="lcard__t">Enterprise Crawl Budget Optimization</h3><span class="lcard__d">Evaluating server crawl budgets, database index errors, and Core Web Vitals to optimize indexing frequencies.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="ludhiana/seo-services-for-ludhiana-businesses.html"><span class="lcard__k">Topical Authority</span><h3 class="lcard__t">Constructing Content Clusters</h3><span class="lcard__d">How mapping sub-topics and content loops secures long-term topical dominance for high-intent search terms.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="ludhiana/local-seo-for-ludhiana-businesses.html"><span class="lcard__k">Local Search</span><h3 class="lcard__t">Local SEO &amp; Map Pack Domination</h3><span class="lcard__d">Optimizing Google Business Profiles and local entity citations for high-intent nearby buyers.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="ludhiana/how-to-choose-a-digital-marketing-agency-in-ludhiana.html"><span class="lcard__k">Agency Evaluation</span><h3 class="lcard__t">Evaluating Digital Agencies</h3><span class="lcard__d">How enterprise brands map acquisition channels and evaluate technical execution over vanity metrics.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="ai-agents/ai-agents-vs-chatbots.html"><span class="lcard__k">AI agents</span><h3 class="lcard__t">AI Agents vs. Chatbots: The Enterprise Decision Guide</h3><span class="lcard__d">Understand the operational differences between basic chatbots and autonomous AI agents. Learn how to deploy cognitive workflows for database integrations.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="automation/behavioral-lead-nurturing-b2b.html"><span class="lcard__k">Automation</span><h3 class="lcard__t">Behavioral Lead Nurturing: The B2B Growth Playbook</h3><span class="lcard__d">Learn how to structure automated behavioral nurturing workflows, configure lead scores, and trigger CRM pipeline actions to close high-ticket B2B deals.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="paid-ads/google-ads-vs-meta-ads.html"><span class="lcard__k">Paid ads</span><h3 class="lcard__t">Google Ads vs. Meta Ads: Enterprise Advertising Guide</h3><span class="lcard__d">Compare Google Ads search intent with Meta Ads demographic targeting. Learn how to allocate your paid media budget to maximize lead generation ROI.</span><span class="lcard__go">Read more</span></a><a class="lcard reveal" href="web-design/custom-vs-template-websites.html"><span class="lcard__k">Web design</span><h3 class="lcard__t">Custom Web Development vs. Template Websites: High-Growth ROI</h3><span class="lcard__d">Compare performance, speed, and conversion benefits of custom web development against template platforms. Choose the best architecture for scalable revenue.</span><span class="lcard__go">Read more</span></a></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact__inner">
+      <p class="eyebrow eyebrow--light">Start here</p>
+      <h2>Tell us what you need.<br><em>We usually reply the same day.</em></h2>
+      <p class="contact__lead">A 15 minute call is usually enough to know if we are a good fit. If we are not the right people for the job, we will tell you.</p>
+      <div class="contact__actions">
+        <a class="btn btn--light" href="https://wa.me/916280127373?text=Hi%20RareDigital%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">Message us on WhatsApp</a>
+        <a class="btn btn--ghost" href="mailto:agency@raredigital.in?subject=New%20project">agency@raredigital.in</a>
+      </div>
+      <p class="contact__small">Or call <a href="tel:+916280127373">+91 62801 27373</a> · Instagram <a href="https://www.instagram.com/raredigital.in/" target="_blank" rel="noopener">@raredigital.in</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <a class="brand brand--small" href="../">Rare<span>Digital</span></a>
+        <p class="footer__about">Ludhiana, Punjab, India. Working with clients in India, Canada and the US.</p>
+      </div>
+      <nav aria-label="Services">
+        <p class="footer__title">Services</p>
+        <a href="../web-design.html">Web design</a>
+        <a href="../seo.html">SEO</a>
+        <a href="../paid-ads.html">Google and Meta ads</a>
+        <a href="../ai-agents.html">AI agents</a>
+        <a href="../marketing-automation.html">Automation</a>
+        <a href="../landing-pages.html">Landing pages</a>
+      </nav>
+      <nav aria-label="Ludhiana">
+        <p class="footer__title">In Ludhiana</p>
+        <a href="../locations/digital-marketing-agency-ludhiana.html">Digital marketing agency</a>
+        <a href="../locations/web-design-company-ludhiana.html">Web design company</a>
+        <a href="../locations/seo-agency-ludhiana.html">SEO agency</a>
+        <a href="../locations/local-seo-ludhiana.html">Local SEO</a>
+        <a href="../locations/google-ads-agency-ludhiana.html">Google Ads agency</a>
+        <a href="../locations/ai-automation-agency-ludhiana.html">AI automation agency</a>
+      </nav>
+      <div>
+        <p class="footer__title">Contact</p>
+        <a href="mailto:agency@raredigital.in">agency@raredigital.in</a>
+        <a href="tel:+916280127373">+91 62801 27373</a>
+        <a href="https://www.instagram.com/raredigital.in/" target="_blank" rel="noopener">Instagram</a>
+        <a href="../insights/index.html">Insights</a>
+      </div>
+    </div>
+    <p class="footer__legal">© <span id="year">2026</span> Rare Digital</p>
+  </div>
+</footer>
+<a class="float-cta" href="#contact" aria-label="Book a call">Book a call</a>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>
