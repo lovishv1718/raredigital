@@ -79,3 +79,26 @@
   stack.addEventListener("mouseleave", function () { paused = false; });
   setInterval(step, 3800);
 })();
+
+// Mobile menu: the nav links fold into a panel under 860px.
+(function () {
+  var nav = document.querySelector(".nav");
+  var btn = document.querySelector(".nav__toggle");
+  var links = document.getElementById("nav-links");
+  if (!nav || !btn || !links) return;
+
+  function set(open) {
+    nav.classList.toggle("is-open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  btn.addEventListener("click", function () { set(!nav.classList.contains("is-open")); });
+  links.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) { set(false); btn.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (nav.classList.contains("is-open") && !nav.contains(e.target)) set(false);
+  });
+  window.addEventListener("resize", function () { if (window.innerWidth > 860) set(false); });
+})();
